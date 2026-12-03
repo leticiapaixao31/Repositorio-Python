@@ -1,0 +1,6 @@
+nome = str (input("Digite seu nome: "))
+idade = int (input("Digite sua idade: "))
+sexo = str (input("Digite seu sexo: "))
+print ("Seu nome é: ",nome)
+print ("Sua idade é: ",idade)
+print ("Seu sexo é: ",sexo)
